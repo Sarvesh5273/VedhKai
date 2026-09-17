@@ -1,0 +1,1130 @@
+{
+  "dataset": "Oil Spill Segmentation",
+  "creator": "William Alberto Ramirez",
+  "doi": "10.5281/zenodo.4672426",
+  "license": "CC-BY-4.0",
+  "source": "https://zenodo.org/api/records/4672426",
+  "archive_md5": "cff59307844603e86d2b1c641d1b5a37",
+  "advertised_scenes": 23,
+  "observed_pairs": 21,
+  "shared_dates_in_supplied_split": [
+    "20181219",
+    "20200224",
+    "20200319"
+  ],
+  "records": [
+    {
+      "scene_id": "2018_08_21_",
+      "date_group": "20180821",
+      "supplied_split": "train",
+      "image": "train/images/2018_08_21_.tif",
+      "mask": "train/masks/2018_08_21_.tif",
+      "image_sha256": "5e2fc58e20fd059c61d9ae4f0aab896c646eed910faa68094988dd43efea3a30",
+      "mask_sha256": "72bf7298474d9970badb7cac681e62c5fb4e92303c1496a58e42114cbcdf0ef9",
+      "shape": [
+        4572,
+        5701
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 518479
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 518479,
+      "sample_percentiles": [
+        -36.90531921386719,
+        -32.32606830596924,
+        -24.910887718200684,
+        -20.53520011901854,
+        3.2960758209228516
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        304351.68832182453,
+        0.0,
+        -10.0,
+        3235153.4602488736,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        304351.68832182453,
+        0.0,
+        -10.0,
+        3235153.4602488736,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "2018_09_14_",
+      "date_group": "20180914",
+      "supplied_split": "train",
+      "image": "train/images/2018_09_14_.tif",
+      "mask": "train/masks/2018_09_14_.tif",
+      "image_sha256": "82f62276cda779b634ff7836a3778ca116d6ab33e079e800fff4241df5d815d1",
+      "mask_sha256": "d3df60d94d7a983c71b93c3d8e46fe6342c30ac80c9a29a84e226e9a689baa2d",
+      "shape": [
+        3216,
+        3602
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 501300
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 501300,
+      "sample_percentiles": [
+        -35.47156524658203,
+        -32.93044147491455,
+        -27.558734893798828,
+        -23.20939874649048,
+        6.570474147796631
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        303167.26986225345,
+        0.0,
+        -10.0,
+        3230871.537411003,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        303167.26986225345,
+        0.0,
+        -10.0,
+        3230871.537411003,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "2018_12_07",
+      "date_group": "20181207",
+      "supplied_split": "train",
+      "image": "train/images/2018_12_07.tif",
+      "mask": "train/masks/2018_12_07.tif",
+      "image_sha256": "f6f34c7589787a4864a2f8a711950ca9ef1f8b5a55a19c2546fb45ad63369ff9",
+      "mask_sha256": "037d378d0f0615b1d7e6cac4418acfa61faef07ec69534af6c043b8b799f7d1d",
+      "shape": [
+        2259,
+        4424
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 163126
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 163126,
+      "sample_percentiles": [
+        -31.676597595214844,
+        -25.250288200378417,
+        -19.25495147705078,
+        -15.281674909591668,
+        5.277225017547607
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        277954.2028076417,
+        0.0,
+        -10.0,
+        3213027.717729572,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        277954.2028076417,
+        0.0,
+        -10.0,
+        3213027.717729572,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "2018_12_07_b",
+      "date_group": "20181207",
+      "supplied_split": "train",
+      "image": "train/images/2018_12_07_b.tif",
+      "mask": "train/masks/2018_12_07_b.tif",
+      "image_sha256": "8da353845a0856742ade9bcb64dd4e06e3296495a8f2fb7c3b9bd84614fbcbcd",
+      "mask_sha256": "f9802bc6f4d48acf33b8c3fec4c06cafeb263d33a0f3baefbf3817868a330c30",
+      "shape": [
+        2058,
+        4922
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 29110
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 29110,
+      "sample_percentiles": [
+        -21.59625816345215,
+        -18.058395099639892,
+        -14.988326072692871,
+        -12.021917009353638,
+        4.394847393035889
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        128944.2028076417,
+        0.0,
+        -10.0,
+        3138117.717729572,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        128944.2028076417,
+        0.0,
+        -10.0,
+        3138117.717729572,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "2018_12_19",
+      "date_group": "20181219",
+      "supplied_split": "train",
+      "image": "train/images/2018_12_19.tif",
+      "mask": "train/masks/2018_12_19.tif",
+      "image_sha256": "32c44be08fe3870bcbfc176360914b6cb2d131d074fcd83b5091a1191b91a902",
+      "mask_sha256": "acb2457a962ffc5274a27f28f3b6bdbf2447f0b3d1de635f9886d2cf3488fa8c",
+      "shape": [
+        2421,
+        5164
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 205958
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 205958,
+      "sample_percentiles": [
+        -30.893247604370117,
+        -26.73048973083496,
+        -19.686264038085938,
+        -8.314847660064695,
+        12.798797607421875
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        205731.59405453247,
+        0.0,
+        -10.0,
+        3264118.9172162125,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        205731.59405453247,
+        0.0,
+        -10.0,
+        3264118.9172162125,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "2018_12_19_b",
+      "date_group": "20181219",
+      "supplied_split": "train",
+      "image": "train/images/2018_12_19_b.tif",
+      "mask": "train/masks/2018_12_19_b.tif",
+      "image_sha256": "d6f99be47e8742ba48a54c69052783dd8cd7c6ee1eccbc8367e99b154cbb5eaa",
+      "mask_sha256": "756172e135f37663d6abd8e9e1b02e6d393cfeaef9ffbde215a6f04b12558544",
+      "shape": [
+        2165,
+        4640
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 86142
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 86142,
+      "sample_percentiles": [
+        -29.57405662536621,
+        -20.305790519714357,
+        -16.60662841796875,
+        -13.890375518798827,
+        6.534364223480225
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        197661.59405453247,
+        0.0,
+        -10.0,
+        3216508.9172162125,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        197661.59405453247,
+        0.0,
+        -10.0,
+        3216508.9172162125,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "2018_12_31_b",
+      "date_group": "20181231",
+      "supplied_split": "train",
+      "image": "train/images/2018_12_31_b.tif",
+      "mask": "train/masks/2018_12_31_b.tif",
+      "image_sha256": "9502bec654aff114674a930c0c7c8f8a2af49657ba11b4642487f663ab8c4462",
+      "mask_sha256": "5b7412c7c1a5e5285c40c59ea59de5ea036808c2477169f6d775be7ed4b6adcc",
+      "shape": [
+        2965,
+        5564
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 601327
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 601327,
+      "sample_percentiles": [
+        -32.55453872680664,
+        -30.38750829696655,
+        -22.396130561828613,
+        -8.743176889419546,
+        22.637182235717773
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        264101.8039669605,
+        0.0,
+        -10.0,
+        3213994.587712208,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        264101.8039669605,
+        0.0,
+        -10.0,
+        3213994.587712208,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "20190816",
+      "date_group": "20190816",
+      "supplied_split": "train",
+      "image": "train/images/20190816.tif",
+      "mask": "train/masks/20190816.tif",
+      "image_sha256": "03a281f6f05ff2b054b1f21c18250331f21504f0db094df09d21b3ea3a213f23",
+      "mask_sha256": "51dca6ed3129ccc1bb335a05c78ef212e1a4a7c12be6e02d3a6a45b7fea8b1ac",
+      "shape": [
+        1942,
+        3470
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 72209
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 72209,
+      "sample_percentiles": [
+        -34.14248275756836,
+        -26.035161018371582,
+        -23.033573150634766,
+        -18.720672225952146,
+        7.884072303771973
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        301998.83839135873,
+        0.0,
+        -10.0,
+        3214835.127054147,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        301998.83839135873,
+        0.0,
+        -10.0,
+        3214835.127054147,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "20190908",
+      "date_group": "20190908",
+      "supplied_split": "train",
+      "image": "train/images/20190908.tif",
+      "mask": "train/masks/20190908.tif",
+      "image_sha256": "f0bb5abd4552f33bb8b7d840f078b4e419fab3803869a5295cd8301296bf18ba",
+      "mask_sha256": "77b50de8918ffa319cd2c8774465493b35da42c24baa8bc573137319bc89867f",
+      "shape": [
+        1891,
+        3283
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 59628
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 59628,
+      "sample_percentiles": [
+        -33.92021942138672,
+        -31.124051666259767,
+        -25.897692680358887,
+        -23.0628568649292,
+        10.050341606140137
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        835862.251607296,
+        0.0,
+        -10.0,
+        2723662.6594471936,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        835862.251607296,
+        0.0,
+        -10.0,
+        2723662.6594471936,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "20200224",
+      "date_group": "20200224",
+      "supplied_split": "train",
+      "image": "train/images/20200224.tif",
+      "mask": "train/masks/20200224.tif",
+      "image_sha256": "605b35d5ba39248831edf14c0d6dff1328ace5f7a0a55d6fac41439080d7f14f",
+      "mask_sha256": "7450a77d241d7883955d356f0a45d161c3040c9233a2354c7b63e153c95d9cdf",
+      "shape": [
+        4195,
+        3108
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 171827
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 171827,
+      "sample_percentiles": [
+        -34.311092376708984,
+        -32.830604553222656,
+        -22.980194091796875,
+        -18.162814331054687,
+        5.748536586761475
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        287182.74524772307,
+        0.0,
+        -10.0,
+        3204697.950594548,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        287182.74524772307,
+        0.0,
+        -10.0,
+        3204697.950594548,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "20200307",
+      "date_group": "20200307",
+      "supplied_split": "train",
+      "image": "train/images/20200307.tif",
+      "mask": "train/masks/20200307.tif",
+      "image_sha256": "96d7d0a61407b33495896459f836aad4ae65b172ccc7fe64963eb9cd8ea350e6",
+      "mask_sha256": "17573f8d9f7e83e7aa75ffbaa674ec6a175f424089a0862dd53f4c0689e2f98b",
+      "shape": [
+        1994,
+        3263
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 41095
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 41095,
+      "sample_percentiles": [
+        -31.98321533203125,
+        -25.96899480819702,
+        -22.723952293395996,
+        -20.202732372283933,
+        6.463625431060791
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        288055.9017078412,
+        0.0,
+        -10.0,
+        3207279.030006452,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        288055.9017078412,
+        0.0,
+        -10.0,
+        3207279.030006452,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "20200319",
+      "date_group": "20200319",
+      "supplied_split": "train",
+      "image": "train/images/20200319.tif",
+      "mask": "train/masks/20200319.tif",
+      "image_sha256": "79643d480964cb82c19105ad6ba653ebbac7e8aebbcf2af3643c81ecae9f5526",
+      "mask_sha256": "9e74e0ccf12e2a6470c2bb0fc1086d2195dd6c1acb51f981e15ad467cc3f38cb",
+      "shape": [
+        1476,
+        2072
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 13889
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 13889,
+      "sample_percentiles": [
+        -31.551904678344727,
+        -26.157428741455078,
+        -22.581583976745605,
+        -19.53553590774536,
+        6.635272979736328
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        281661.98388538795,
+        0.0,
+        -10.0,
+        3282632.7285611425,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        281661.98388538795,
+        0.0,
+        -10.0,
+        3282632.7285611425,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "20200331",
+      "date_group": "20200331",
+      "supplied_split": "train",
+      "image": "train/images/20200331.tif",
+      "mask": "train/masks/20200331.tif",
+      "image_sha256": "2b2f1e167f67d045fba3735841985fc6f48f2bf365cfd61969d83ea6cd83ea6f",
+      "mask_sha256": "aa12da981cd67ec48b8efd3b12f61cb195e155ae3fccb7dad1ac7ffb8dba02a3",
+      "shape": [
+        2007,
+        3690
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 22074
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 22074,
+      "sample_percentiles": [
+        -32.04692077636719,
+        -26.78203601837158,
+        -22.080791473388672,
+        -7.583081984519951,
+        5.100539684295654
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        286987.71036565845,
+        0.0,
+        -10.0,
+        3220091.9635959887,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        286987.71036565845,
+        0.0,
+        -10.0,
+        3220091.9635959887,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "20200822",
+      "date_group": "20200822",
+      "supplied_split": "train",
+      "image": "train/images/20200822.tif",
+      "mask": "train/masks/20200822.tif",
+      "image_sha256": "0cbadac56d6f84b786d9a5e93e1a2339bec4581494516bbe571fb9cb8e5217eb",
+      "mask_sha256": "673aae0dd5663309966f1ff0727faf7d3b432d479a50c48031893e9b29ebb30f",
+      "shape": [
+        1839,
+        2978
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 15848
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 15848,
+      "sample_percentiles": [
+        -31.347618103027344,
+        -25.18140459060669,
+        -22.273338317871094,
+        -19.279688358306885,
+        7.136363506317139
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        293222.19330551795,
+        0.0,
+        -10.0,
+        3218980.2892385954,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        293222.19330551795,
+        0.0,
+        -10.0,
+        3218980.2892385954,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "2018_09_26",
+      "date_group": "20180926",
+      "supplied_split": "test",
+      "image": "test/images/2018_09_26.tif",
+      "mask": "test/masks/2018_09_26.tif",
+      "image_sha256": "eb382bb498d51ae6d4f4b8d0c3dc4dd15ba6137290eb5ca4a473c4b60a2e685a",
+      "mask_sha256": "4d8a7c191362b9902e0f07ef167dcf12ec16a89c7d37db1f49dc350a24662a7b",
+      "shape": [
+        2555,
+        5083
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 425005
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 425005,
+      "sample_percentiles": [
+        -32.735206604003906,
+        -30.720262336730958,
+        -22.04337215423584,
+        -11.795834827423084,
+        14.454647064208984
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        263759.2790307612,
+        0.0,
+        -10.0,
+        3210617.518601302,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        263759.2790307612,
+        0.0,
+        -10.0,
+        3210617.518601302,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "2018_12_19_d",
+      "date_group": "20181219",
+      "supplied_split": "test",
+      "image": "test/images/2018_12_19_d.tif",
+      "mask": "test/masks/2018_12_19_d.tif",
+      "image_sha256": "53d1565fc43b29252076e0df30886ed15aa227e8c08cc655a2dc1dc399eacf2e",
+      "mask_sha256": "a0004f2a9e7ece2af77b6778a69899786696d833ed166144b41aa832863a297c",
+      "shape": [
+        1116,
+        2340
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 59487
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 59487,
+      "sample_percentiles": [
+        -32.59395980834961,
+        -30.797893810272218,
+        -23.41405487060547,
+        -3.6076074361801145,
+        7.449756622314453
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        282071.59405453247,
+        0.0,
+        -10.0,
+        3247408.9172162125,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        282071.59405453247,
+        0.0,
+        -10.0,
+        3247408.9172162125,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "2018_12_19_e",
+      "date_group": "20181219",
+      "supplied_split": "test",
+      "image": "test/images/2018_12_19_e.tif",
+      "mask": "test/masks/2018_12_19_e.tif",
+      "image_sha256": "f79d5ce3d8efbdb39b056355c78616c42b32517c345de9cc76cb820b1fc7649c",
+      "mask_sha256": "0654e3bad0c3b612095261d83f18d09a2af8832dd1ae8f651b1e57f6eafd7bd5",
+      "shape": [
+        2380,
+        3772
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 41400
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 41400,
+      "sample_percentiles": [
+        -33.576751708984375,
+        -26.55439147949219,
+        -21.86865234375,
+        -19.334646129608153,
+        9.749434471130371
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        320181.59405453247,
+        0.0,
+        -10.0,
+        3239908.9172162125,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        320181.59405453247,
+        0.0,
+        -10.0,
+        3239908.9172162125,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "2018_12_19_f_",
+      "date_group": "20181219",
+      "supplied_split": "test",
+      "image": "test/images/2018_12_19_f_.tif",
+      "mask": "test/masks/2018_12_19_f_.tif",
+      "image_sha256": "9eea992eac648f536d99be9d562f6f9eb9d72e6230ae175dcf25d302e1de6f67",
+      "mask_sha256": "03c56920cd35a21bb314d97aa8e967a4741e80b136de366f4c5d469a8f19420a",
+      "shape": [
+        2554,
+        3250
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 596199
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 596199,
+      "sample_percentiles": [
+        -35.371639251708984,
+        -32.81908531188965,
+        -21.719470977783203,
+        -17.993732166290282,
+        2.1744797229766846
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        298131.59405453247,
+        0.0,
+        -10.0,
+        3225518.9172162125,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        298131.59405453247,
+        0.0,
+        -10.0,
+        3225518.9172162125,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "20191015",
+      "date_group": "20191015",
+      "supplied_split": "test",
+      "image": "test/images/20191015.tif",
+      "mask": "test/masks/20191015.tif",
+      "image_sha256": "ab702ce7a0022b0765c76feb8390344286d97ecadad212d2678f1676c5f4b295",
+      "mask_sha256": "35774a747aea2bf8ffcb2c865a59f09f7b7867410aeee2d33acdb16342a66326",
+      "shape": [
+        1683,
+        5050
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 441360
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 441360,
+      "sample_percentiles": [
+        -32.62286376953125,
+        -30.15262565612793,
+        -23.899385452270508,
+        -20.4426962852478,
+        7.579695701599121
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        264486.6462806454,
+        0.0,
+        -10.0,
+        3203959.6541649555,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        264486.6462806454,
+        0.0,
+        -10.0,
+        3203959.6541649555,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "20200224_b",
+      "date_group": "20200224",
+      "supplied_split": "test",
+      "image": "test/images/20200224_b.tif",
+      "mask": "test/masks/20200224_b.tif",
+      "image_sha256": "4b75aeffa2d6987dcb19bedd1b40af7fde59a2b0248b686cf90fcbd76a93fd26",
+      "mask_sha256": "845b4f6e2e4fb155c5b1dbaecbba06882733623f0ae9d7a4388a4e4707b34519",
+      "shape": [
+        1709,
+        2590
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 44911
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 44911,
+      "sample_percentiles": [
+        -26.94734764099121,
+        -18.24693145751953,
+        -15.376121520996094,
+        -12.95055422782898,
+        11.361030578613281
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        198362.74524772307,
+        0.0,
+        -10.0,
+        3195107.950594548,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        198362.74524772307,
+        0.0,
+        -10.0,
+        3195107.950594548,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    },
+    {
+      "scene_id": "20200319b",
+      "date_group": "20200319",
+      "supplied_split": "test",
+      "image": "test/images/20200319b.tif",
+      "mask": "test/masks/20200319b.tif",
+      "image_sha256": "5503f0ee82fadcf2006f0feced657e337ae5a9cc45bd403eeca45ada9e3d069c",
+      "mask_sha256": "b763bd064655efcccdec3ce57e7f5375a584063001dd195116c997231ce8d1ce",
+      "shape": [
+        1528,
+        2641
+      ],
+      "image_dtype": "float32",
+      "mask_dtype": "float32",
+      "label_counts": {
+        "1.0": 38732
+      },
+      "image_nodata": null,
+      "mask_nodata": 0.0,
+      "mask_valid_pixels": 38732,
+      "sample_percentiles": [
+        -31.669843673706055,
+        -23.5573450088501,
+        -20.578192710876465,
+        -16.848077106475824,
+        3.1380155086517334
+      ],
+      "crs": "EPSG:32616",
+      "transform": [
+        10.0,
+        0.0,
+        289171.98388538795,
+        0.0,
+        -10.0,
+        3215562.7285611425,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mask_crs": "EPSG:32616",
+      "mask_transform": [
+        10.0,
+        0.0,
+        289171.98388538795,
+        0.0,
+        -10.0,
+        3215562.7285611425,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "georeferencing_matches": true
+    }
+  ]
+}
