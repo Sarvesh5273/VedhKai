@@ -50,16 +50,30 @@ def stack(batch: list[dict]) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
     return images, labels, valid
 
 
-def masked_loss(logits: torch.Tensor, labels: torch.Tensor, valid: torch.Tensor) -> torch.Tensor:
+def masked_loss(logits: torch.Tensor, labels: torch.Tensor, valid: torch.Tensor,
+                pos_weight: torch.Tensor | None = None) -> torch.Tensor:
     if logits.shape != labels.shape or labels.shape != valid.shape:
         raise ValueError("Loss tensor shapes must match")
     if valid.sum().item() == 0:
         raise ValueError("Batch has no valid pixels")
-    loss = nn.functional.binary_cross_entropy_with_logits(logits, labels, reduction="none")
+    loss = nn.functional.binary_cross_entropy_with_logits(
+        logits, labels, reduction="none", pos_weight=pos_weight)
     return (loss * valid).sum() / valid.sum()
 
 
-def evaluate(model: nn.Module, patches: list[dict], batch_size: int) -> dict:
+def positive_weight(train: list[dict]) -> torch.Tensor:
+    positives = sum(float((p["label"] * p["valid_mask"]).sum()) for p in train)
+    valid_total = sum(float(p["valid_mask"].sum()) for p in train)
+    if positives <= 0 or valid_total <= 0:
+        raise ValueError("No positive labels among valid pixels")
+    rate = positives / valid_total
+    if not np.isfinite(rate) or rate >= 1.0:
+        raise ValueError("Degenerate positive rate")
+    return torch.tensor([float(np.clip((1.0 - rate) / rate, 1.0, 250.0))])
+
+
+def evaluate(model: nn.Module, patches: list[dict], batch_size: int,
+             pos_weight: torch.Tensor | None = None) -> dict:
     model.eval()
     scene_counts: dict[str, metrics_mod.ConfusionCounts] = {}
     total_loss = 0.0
@@ -70,7 +84,7 @@ def evaluate(model: nn.Module, patches: list[dict], batch_size: int) -> dict:
             images, labels, valid = stack(batch)
             logits = model(images)
             n = int(valid.sum().item())
-            total_loss += float(masked_loss(logits, labels, valid).item()) * n
+            total_loss += float(masked_loss(logits, labels, valid, pos_weight).item()) * n
             total_pixels += n
             preds = (torch.sigmoid(logits) >= 0.5).float()
             for index, patch in enumerate(batch):
@@ -157,6 +171,7 @@ def main() -> None:
     val_positive = sum(float((p["label"] * p["valid_mask"]).sum()) for p in val)
     if train_positive == 0 or val_positive == 0:
         raise ValueError("Sample contains no positive labels; expand predeclared sampling budget")
+    pos_weight = positive_weight(train)
     args.output.mkdir(parents=True, exist_ok=False)
     config = {
         "args": {k: str(v) if isinstance(v, Path) else v for k, v in vars(args).items()},
@@ -175,6 +190,7 @@ def main() -> None:
                                       for p in patches] for name, patches in [("train", train),
                                                                              ("val", val)]},
         "positive_pixels": {"train": train_positive, "val": val_positive},
+        "pos_weight": float(pos_weight.item()),
         "limitations": [
             "SMOKE ONLY: zero nodata assumed background; creator confirmation outstanding",
             "Date-disjoint is not verified event-disjoint or geographically independent",
@@ -197,7 +213,7 @@ def main() -> None:
             batch = [train[int(i)] for i in order[start:start + args.batch_size]]
             images, labels, valid = stack(batch)
             optimizer.zero_grad()
-            loss = masked_loss(model(images), labels, valid)
+            loss = masked_loss(model(images), labels, valid, pos_weight)
             if not torch.isfinite(loss):
                 raise ValueError("Non-finite training loss")
             loss.backward()
@@ -205,13 +221,14 @@ def main() -> None:
             n = int(valid.sum().item())
             total_loss += float(loss.item()) * n
             total_pixels += n
-        validation = evaluate(model, val, args.batch_size)
+        validation = evaluate(model, val, args.batch_size, pos_weight)
         entry = {"epoch": epoch + 1, "train_loss": total_loss / total_pixels,
                  "validation": validation}
         history.append(entry)
         print(json.dumps(entry), flush=True)
     torch.save({"model": model.state_dict(), "normalization": asdict(stats),
-                "base_channels": args.base_channels}, args.output / "model.pt")
+                "base_channels": args.base_channels, "pos_weight": float(pos_weight.item())},
+               args.output / "model.pt")
     save_json(args.output / "results.json", {
         "history": history,
         "elapsed_seconds": time.monotonic() - started,
