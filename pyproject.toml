@@ -1,7 +1,7 @@
 [project]
-name = "vedh"
+name = "vedhkai"
 version = "0.1.0"
-description = "Penetrating observation for SAR oil-spill segmentation — calibrated selective prediction under geographic shift"
+description = "VedhKai: penetrating observation for SAR oil-spill detection with calibrated selective prediction"
 requires-python = ">=3.11,<3.13"
 dependencies = [
     "numpy>=1.26,<3",

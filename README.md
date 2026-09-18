@@ -1,12 +1,12 @@
-# Vedh — Penetrating Observation for SAR Oil-Spill Detection
+# VedhKai — Penetrating Ocean Observation for SAR Oil-Spill Detection
 
 Reproducible foundation for a research study on SAR oil-spill segmentation.
 **Status: pipeline verified, research not yet claimable.** Read `RESEARCH.md` for the
 literature picture and `PLAN.md` for the phased plan. Everything below is what actually
 exists in this repo and how to run it.
 
-> **Vedh** (Sanskrit: वेध) — penetrating observation. The satellite watches water with
-> the same intent: deep, unhurried, precise. When it is uncertain, it says so.
+> **VedhKai** — वेध (Sanskrit: penetrating) + 海 (Japanese: ocean). The satellite
+> watches water with deep, unhurried precision. When it is uncertain, it says so.
 
 ---
 
