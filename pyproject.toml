@@ -1,7 +1,7 @@
 [project]
-name = "oilspill-research"
+name = "vedh"
 version = "0.1.0"
-description = "Auditable SAR oil-spill segmentation research baseline"
+description = "Penetrating observation for SAR oil-spill segmentation — calibrated selective prediction under geographic shift"
 requires-python = ">=3.11,<3.13"
 dependencies = [
     "numpy>=1.26,<3",
