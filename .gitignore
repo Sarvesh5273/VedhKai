@@ -7,3 +7,8 @@ data/raw/
 runs/
 *.pyc
 .DS_Store
+.env
+.env.*
+*.pem
+*.key
+node_modules/
